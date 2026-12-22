@@ -73,7 +73,7 @@ const N = b.length;
 // Worst case per input byte is an empty line: 1 byte in, "INVALID\n" (8)
 // out, so 8*N+16 always holds every answer.
 const out = Buffer.allocUnsafe(N * 8 + 16);
-const d = new Uint8Array(64); // digits of the current line (a line is <= 64 chars)
+const d = new Uint8Array(128); // digits of the current line (a line is <= 64 chars)
 let o = 0;
 let i = 0;
 
